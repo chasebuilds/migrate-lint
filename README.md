@@ -253,6 +253,11 @@ pytest
 
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14.
 
+## Related projects
+
+- [sql-lint-lab](https://github.com/chasebuilds/sql-lint-lab): SQL anti-pattern linter with its own tokenizer and parser
+- [openapi-diff](https://github.com/chasebuilds/openapi-diff): OpenAPI breaking-change detector
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
